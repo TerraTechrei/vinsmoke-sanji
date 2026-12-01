@@ -6,8 +6,8 @@ An independent Discord Rich Presence application made for fun and entertainment.
 
 ## Legal Information
 
-- [Terms of Service](terms.md)
-- [Privacy Policy](privacy.md)
+- [Terms of Service](https://TerraTechrei.github.io/vinsmoke-sanji/terms.html)
+- [Privacy Policy](https://TerraTechrei.github.io/vinsmoke-sanji/privacy.html)
 
 ## About
 
